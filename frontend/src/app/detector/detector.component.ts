@@ -93,6 +93,7 @@ export class DetectorComponent implements OnInit {
       reader.onload = (e: any) => {
         this.imagePreview = e.target.result;
       };
+     
       reader.readAsDataURL(file);
     }
   }
@@ -131,7 +132,7 @@ export class DetectorComponent implements OnInit {
       if (response.success) {
         console.log('Detection response:', response.results);
         this.updateDetectionResults(response.results);
-        this.updateCharts();
+        //this.updateCharts();
         this.loadHistory();
         this.loadMetrics();
       }

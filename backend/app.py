@@ -16,7 +16,8 @@ app = Flask(__name__)
 CORS(app)
 
 class SpaceStationDetector:
-    def __init__(self, model_path="C:/Users/ManojKumar/Downloads/Hackathon_Dataset/HackByte_Dataset/runs/detect/train2/weights/best.pt"):
+    def __init__(self, model_path='../runs/detect/train2/weights/best.pt'):
+
         self.model_path = model_path
         self.model = None
         self.load_model()

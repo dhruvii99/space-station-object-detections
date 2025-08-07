@@ -92,5 +92,8 @@
       }
     }
   },
-  "defaultProject": "space-station-detector"
+  "defaultProject": "space-station-detector",
+  "cli": {
+    "analytics": false
+  }
 } 
